@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Ravichandran N. 👋
 
-<!--
-**ravi01082006/ravi01082006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Java Full Stack Developer and BCA graduate (2026) from Annai Theresa Arts and Science.
+Currently pursuing Java Full Stack Development training at Pumo Technovation.
 
-Here are some ideas to get you started:
+## Skills
+- Java
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Object-Oriented Programming (OOP)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Academic Project
+### NSS Management System
+An academic project to manage National Service Scheme activities and records digitally.
+
+## Currently Learning
+- Java Full Stack Development
+- Interview preparation in Java, SQL, HTML, CSS, and JavaScript
+
+## Contact
+- Email: ravichandrann0108@gmail.com
